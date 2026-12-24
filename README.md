@@ -17,7 +17,7 @@ governance.
 | Project | Focus |
 |---|---|
 | [MILES](MILES.md) | Financial reconciliation, fixed asset analysis and variance investigation |
-| [TRACE](TRACE.md) | Capital interest calculations, accounting automation and journal entry preparation |
+| [TRACE](TRACE.md) | Capitalized interest calculations, accounting automation and journal entry preparation |
 
 ## Development Principles
 

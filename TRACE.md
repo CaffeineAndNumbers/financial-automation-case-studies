@@ -1,4 +1,4 @@
-# TRACE — Capital Interest Analysis
+# TRACE — Capitalized Interest Analysis
 
 **Project Developer:** Danny Molloy  
 **Domain:** Capital Accounting and Financial Automation  
@@ -6,7 +6,7 @@
 
 ## Business Challenge
 
-Capital interest accounting involves preparing financial inputs,
+Capitalized interest accounting involves preparing financial inputs,
 performing calculations, applying accounting requirements,
 reconciling results, and preparing journal entries.
 
@@ -18,7 +18,7 @@ structured and repeatable financial processing application.
 
 ## Project Objectives
 
-- Automate capital interest calculations.
+- Automate capitalized interest calculations.
 - Improve consistency in financial data processing.
 - Support controlled journal entry preparation.
 - Enhance reconciliation and validation.
@@ -29,11 +29,22 @@ structured and repeatable financial processing application.
 | Capability | Purpose |
 |---|---|
 | Financial data processing | Prepare inputs for accounting calculations |
-| Capital interest calculation | Apply established financial requirements |
+| Capitalized interest calculation | Apply established financial requirements |
 | Journal entry generation | Prepare accounting entries for review |
 | Adjustment processing | Support changes to previously calculated amounts |
 | Financial reconciliation | Compare results against established balances |
 | Validation controls | Identify discrepancies before release |
+| Rate comparison | Compare posted rates with expected rates |
+| Review sign-off | Record the accountant's review of prepared entries |
+| Post-entry check | Check the entry after it is posted |
+
+## Conceptual Workflow
+
+![Conceptual TRACE workflow in five steps: pull the postings, compare rates, prepare entries, review and sign off, and check the entry. A red tick marks the accountant's review.](images/trace-conceptual-workflow.png)
+
+*Conceptual view of the TRACE workflow and the skills each step draws on.
+It is not a system architecture diagram or an application screenshot,
+and it contains no company data.*
 
 ## My Contribution
 
@@ -75,7 +86,7 @@ rather than assumed or reconstructed results.
 ## Business Value
 
 TRACE is designed to improve the consistency and repeatability
-of capital interest accounting by consolidating multiple
+of capitalized interest accounting by consolidating multiple
 processing activities into a structured application.
 
 The solution supports financial review, validation, and

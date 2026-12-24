@@ -35,6 +35,14 @@ within a structured financial reconciliation application.
 | Transaction traceability | Connect analytical findings to source records |
 | Analytical exports | Support further review and documentation |
 
+## Conceptual Workflow
+
+![Conceptual MILES workflow in five steps: source reports, compare ledgers, flag variances, explain the cause, and export findings. A return line shows that findings trace back to source records.](images/miles-conceptual-workflow.png)
+
+*Conceptual view of the MILES workflow and the skills each step draws on.
+It is not a system architecture diagram or an application screenshot,
+and it contains no company data.*
+
 ## My Contribution
 
 - Identified accounting requirements and analytical challenges.
